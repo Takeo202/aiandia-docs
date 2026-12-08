@@ -1,0 +1,23 @@
+site_name: Aiandia AI Engineering & CLI Utilities Documentation
+site_description: Technical reference documentation for Aiandia zero-dependency Python CLI utilities and interactive AI engineering calculators covering local LLMs, VRAM sizing, token economics, RAG pipelines, prompt security, and GEO.
+site_url: https://aiandia-docs.readthedocs.io/
+repo_url: https://github.com/Takeo202/aiandia-docs
+repo_name: Takeo202/aiandia-docs
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: light blue
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Overview & Architecture: index.md
+  - Local LLMs & Infrastructure ROI: local-llm.md
+  - Token Economics & Context Density: tokens-context.md
+  - RAG Ingestion & Chunking Pipelines: rag-pipelines.md
+  - Prompt Engineering, Security & GEO: prompts-security-geo.md
